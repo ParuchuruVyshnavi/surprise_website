@@ -2002,3 +2002,85 @@ body {
         max-width: 90%;
     }
 }
+
+/* =====================================
+   HOME INTRO - MOBILE TEXT FIX
+===================================== */
+
+@media (max-width: 600px) {
+
+    #home {
+        justify-content: flex-start;
+        align-items: center;
+        padding: 60px 6% 35px;
+        overflow-x: hidden;
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+
+    #home > .hero {
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px 0;
+        margin: auto 0;
+        box-sizing: border-box;
+    }
+
+    #home .eyebrow {
+        max-width: 100%;
+        font-size: 9px;
+        letter-spacing: 2px;
+        text-align: center;
+        line-height: 1.8;
+    }
+
+    #home .hero-name {
+        width: 100%;
+        max-width: 100%;
+        font-size: clamp(34px, 10vw, 48px);
+        line-height: 1.2;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    #home .hero-line {
+        max-width: 70%;
+    }
+
+    #home .floating-message-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 150px;
+        padding: 25px 18px;
+        margin: 30px 0;
+        box-sizing: border-box;
+    }
+
+    #home #typingMessage {
+        width: 100%;
+        max-width: 100%;
+        font-size: 14px;
+        line-height: 1.8;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    #home .next-slide {
+        margin: 25px auto 15px !important;
+    }
+
+    #home .hero-number {
+        position: relative;
+        right: auto;
+        bottom: auto;
+        margin: 20px 0 0 auto;
+    }
+}
