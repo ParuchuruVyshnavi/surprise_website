@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Nagoor — A Little Something</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Cormorant+Garamond:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND EFFECTS -->
+    <div class="love-background">
+        <div id="loveSymbols"></div>
+        <div class="heart-glow heart-one"></div>
+        <div class="heart-glow heart-two"></div>
+        <div class="heart-glow heart-three"></div>
+        <div class="sparkle sparkle-one">✦</div>
+        <div class="sparkle sparkle-two">✧</div>
+        <div class="sparkle sparkle-three">✦</div>
+        <div class="sparkle sparkle-four">✧</div>
+    </div>
+
+    <div class="cursor-light"></div>
+    <div class="grain"></div>
+
+
+    <!-- OPENING SCREEN -->
+    <section class="intro" id="intro">
+
+        <div class="intro-stars">
+            <span>✦</span>
+            <span>✧</span>
+            <span>✦</span>
+            <span>♡</span>
+            <span>✧</span>
+        </div>
+
+        <p class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+
+        <div class="envelope-area">
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-preview">
+                    <span>A little note</span>
+                    <strong>For you</strong>
+                    <small>With warmth ♡</small>
+                </div>
+
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+                <div class="seal">N</div>
+
+            </div>
+        </div>
+
+        <h1>
+            Some things are<br>
+            <em>better felt</em> than said.
+        </h1>
+
+        <p class="intro-sub">
+            I made this little corner of the world for you.
+        </p>
+
+        <button class="gold-button" id="openLetter">
+            Open your letter <span class="button-arrow">↗</span>
+        </button>
+
+        <p class="tiny-note">
+            A small surprise, with a lot of meaning.
+        </p>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainContent" class="hidden">
+
+        <!-- SECTION 1: INTRODUCTION -->
+        <section class="section hero" id="home">
+            <div class="hero">
+                <p class="eyebrow">THIS LITTLE WORLD IS FOR YOU</p>
+
+                <h1 class="hero-name">
+                    MR.NAGOOR <span>.</span>
+                </h1>
+
+                <div class="hero-line"></div>
+
+
+
+                <div class="floating-message-card">
+                    <span class="typing-label">A THOUGHT ABOUT YOU</span>
+
+                    <p id="typingMessage"></p>
+
+                    <span class="message-heart">♡</span>
+                </div>
+
+                <button class="next-slide" data-next="#qualities">
+                    THERE'S MORE TO YOU
+                    <span class="arrow">↓</span>
+                </button>
+
+                <span class="hero-number">01 / 07</span>
+            </div>
+        </section>
+
+
+        <!-- SECTION 2: QUALITIES -->
+
+
+        <section class="section qualities" id="qualities">
+
+            <div class="section-heading">
+                <span class="eyebrow">A FEW THINGS I NOTICE</span>
+
+                <h2>What makes you <em>Special to Me.</em></h2>
+
+                <p class="section-description">
+                    Some things about you are too special to go unnoticed.
+                    Tap each little card and see what I mean.
+                </p>
+            </div>
+
+            <div class="quality-grid">
+
+                <!-- 1. SMILE -->
+                <div class="quality-card" tabindex="0" role="button" aria-label="Discover Your Smile">
+                    <div class="quality-inner">
+
+                        <div class="quality-front">
+                            <span class="quality-emoji">😊</span>
+                            <strong>Your Smile</strong>
+                            <small>FLIP CHEYI ♡</small>
+                        </div>
+
+                        <div class="quality-back">
+                            <span class="quality-emoji">🥹</span>
+                            <strong>Your Smile</strong>
+                            <p>
+                                Nuvvu navvithe vacche aa sotta buggalu...
+                                entha cute ga untavo telusa?
+                                Nee smile chusthe automatic ga naaku kuda
+                                smile vastundi. Asalu aa smile lo edo magic undi!
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 2. CHARACTER -->
+                <div class="quality-card" tabindex="0" role="button" aria-label="Discover Your Character">
+                    <div class="quality-inner">
+
+                        <div class="quality-front">
+                            <span class="quality-emoji">✨</span>
+                            <strong>Your Character</strong>
+                            <small>FLIP CHEYI ♡</small>
+                        </div>
+
+                        <div class="quality-back">
+                            <span class="quality-emoji">🌟</span>
+                            <strong>Your Character</strong>
+                            <p>
+                                Nee character lo unna simplicity,
+                                nee individuality, nee way of being yourself...
+                                ivanni ninnu special ga chestayi.
+                                Pretend cheyyakunda nuvvu nuvvuga undatam nachuthundi.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 3. CARING -->
+                <div class="quality-card" tabindex="0" role="button" aria-label="Discover Your Caring">
+                    <div class="quality-inner">
+
+                        <div class="quality-front">
+                            <span class="quality-emoji">💗</span>
+                            <strong>Your Caring</strong>
+                            <small>FLIP CHEYI ♡</small>
+                        </div>
+
+                        <div class="quality-back">
+                            <span class="quality-emoji">🫶</span>
+                            <strong>Your Caring</strong>
+                            <p>
+                                Nuvvu care chupinche chinna chinna ways kuda
+                                chaala meaningful ga untayi.
+                                Sometimes oka small concern kuda
+                                entha happiness istundo neeku teliyadu.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 4. EYES -->
+                <div class="quality-card" tabindex="0" role="button" aria-label="Discover Your Eyes">
+                    <div class="quality-inner">
+
+                        <div class="quality-front">
+                            <span class="quality-emoji">👀</span>
+                            <strong>Your Eyes</strong>
+                            <small>FLIP CHEYI ♡</small>
+                        </div>
+
+                        <div class="quality-back">
+                            <span class="quality-emoji">🌙</span>
+                            <strong>Your Eyes</strong>
+                            <p>
+                                Nee eyes lo unde aa expressions...
+                                konni feelings words lekundane cheppagalavu.
+                                Chala beautiful ga untayi.
+                                They have their own little charm.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 5. WAY OF TALKING -->
+                <div class="quality-card" tabindex="0" role="button" aria-label="Discover Your Way of Talking">
+                    <div class="quality-inner">
+
+                        <div class="quality-front">
+                            <span class="quality-emoji">🥰</span>
+                            <strong>Your Way of Talking</strong>
+                            <small>FLIP CHEYI ♡</small>
+                        </div>
+
+                        <div class="quality-back">
+                            <span class="quality-emoji">💬</span>
+                            <strong>Your Way of Talking</strong>
+                            <p>
+                                Nuvvu matlade vidhanam, nee expressions,
+                                nee chinna chinna jokes...
+                                conversation entha simple ga unna,
+                                nee way of talking daniki oka special feel istundi.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- 6. UNDERSTANDING -->
+                <div class="quality-card" tabindex="0" role="button" aria-label="Discover Your Understanding">
+                    <div class="quality-inner">
+
+                        <div class="quality-front">
+                            <span class="quality-emoji">🤍</span>
+                            <strong>Your Understanding</strong>
+                            <small>FLIP CHEYI ♡</small>
+                        </div>
+
+                        <div class="quality-back">
+                            <span class="quality-emoji">🦋</span>
+                            <strong>Your Understanding</strong>
+                            <p>
+                                Okarini ardham chesukovadam anedi
+                                chaala beautiful quality.
+                                Nee understanding nature ni nenu genuinely
+                                appreciate chestanu.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="qualities-footnote">
+                "It's the little things that make someone unforgettable."
+            </p>
+
+            <button class="next-slide" data-next="#gallery">
+                LET'S TURN THE PAGE
+                <span class="arrow">↓</span>
+            </button>
+
+            <span class="hero-number">02 / 07</span>
+
+        </section>
+
+
+        <!-- SECTION 3: PHOTO GALLERY -->
+
+
+
+        <section class="section gallery vault-section" id="gallery">
+
+            <div class="vault-heading">
+                <span class="eyebrow">A LITTLE WORLD OF MEMORIES</span>
+                <h2>Unlock the <em>Moments.</em></h2>
+                <p>Five little memories are waiting for you.<br>
+                    Choose one and discover what's inside.</p>
+            </div>
+
+            <div class="vault-stage">
+
+                <div class="vault-orbit orbit-one"></div>
+                <div class="vault-orbit orbit-two"></div>
+
+                <!-- CENTRAL VAULT -->
+                <div class="vault-center">
+                    <div class="vault-core">
+                        <span class="vault-lock">✧</span>
+                        <span class="vault-center-title">MEMORY<br>VAULT</span>
+                        <span class="vault-center-small">EST. FOREVER</span>
+                    </div>
+                </div>
+
+                <!-- MEMORY 1 -->
+                <button class="memory-orb orb-one" type="button" data-photo="images/nagoor1.jpeg"
+                    data-caption="Some people make an ordinary day feel special." data-title="THE FIRST IMPRESSION"
+                    data-effect="reveal-zoom">
+                    <span class="orb-number">01</span>
+                    <span class="orb-symbol">✦</span>
+                    <span class="orb-label">A Special One</span>
+                </button>
+
+                <!-- MEMORY 2 -->
+                <button class="memory-orb orb-two" type="button" data-photo="images/nagoor2.jpeg"
+                    data-caption="A little moment that deserves a permanent place." data-title="LITTLE MOMENTS"
+                    data-effect="reveal-film">
+                    <span class="orb-number">02</span>
+                    <span class="orb-symbol">♡</span>
+                    <span class="orb-label">Little Moments</span>
+                </button>
+
+                <!-- MEMORY 3 -->
+                <button class="memory-orb orb-three" type="button" data-photo="images/nagoor3.jpeg"
+                    data-caption="Not every favourite memory needs a reason." data-title="A FAVOURITE FRAME"
+                    data-effect="reveal-rotate">
+                    <span class="orb-number">03</span>
+                    <span class="orb-symbol">✧</span>
+                    <span class="orb-label">A Favourite</span>
+                </button>
+
+                <!-- MEMORY 4 -->
+                <button class="memory-orb orb-four" type="button" data-photo="images/nagoor4.jpeg"
+                    data-caption="Some memories stay, even when the moment passes." data-title="TIMELESS"
+                    data-effect="reveal-light">
+                    <span class="orb-number">04</span>
+                    <span class="orb-symbol">☼</span>
+                    <span class="orb-label">Timeless</span>
+                </button>
+
+                <!-- MEMORY 5 -->
+                <button class="memory-orb orb-five" type="button" data-photo="images/nagoor5.jpeg"
+                    data-caption="Five photos, countless stories, one special person." data-title="ONE MORE MEMORY"
+                    data-effect="reveal-gold">
+                    <span class="orb-number">05</span>
+                    <span class="orb-symbol">❋</span>
+                    <span class="orb-label">Forever Remembered</span>
+                </button>
+
+            </div>
+
+            <div class="vault-progress">
+                <div class="progress-info">
+                    <span>MEMORIES DISCOVERED</span>
+                    <span id="vaultCount">0 / 5</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="vaultProgress"></div>
+                </div>
+            </div>
+
+            <!-- UNLOCKED SURPRISE -->
+            <div class="vault-surprise" id="vaultSurprise">
+                <span class="surprise-star">✦</span>
+                <h3>You found them all!</h3>
+                <p>Five pictures. A thousand little reasons to smile.</p>
+                <button type="button" id="surpriseButton">
+                    OPEN YOUR LITTLE SURPRISE ♡
+                </button>
+                <p class="surprise-message" id="surpriseMessage">
+                    No matter how many photos I keep,
+                    the best memories are the moments
+                    that make me smile without even trying.
+                </p>
+            </div>
+
+            <button class="next-slide" data-next="#letter">
+                THERE'S MORE TO THIS STORY
+                <span class="arrow">↓</span>
+            </button>
+
+            <span class="hero-number">03 / 07</span>
+
+        </section>
+
+
+        <!-- MEMORY VIEWER -->
+        <div class="memory-viewer" id="memoryViewer">
+
+            <button type="button" class="viewer-close" id="viewerClose">&times;</button>
+
+            <div class="viewer-content" id="viewerContent">
+
+                <span class="viewer-kicker" id="viewerNumber">
+                    MEMORY 01
+                </span>
+
+                <h2 id="viewerTitle">A SPECIAL MEMORY</h2>
+
+                <div class="viewer-photo">
+                    <img src="" alt="Nagoor memory" id="viewerImage">
+                </div>
+
+                <p class="viewer-caption" id="viewerCaption"></p>
+
+                <div class="viewer-controls">
+                    <button type="button" id="viewerPrev">← PREVIOUS</button>
+                    <span id="viewerPosition">01 / 05</span>
+                    <button type="button" id="viewerNext">NEXT →</button>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+        <!-- SECTION 4: LETTER -->
+        <section class="section letter-section" id="letter">
+
+            <div class="letter-top">
+                <span class="eyebrow">WORDS FROM THE HEART</span>
+
+                <h2>A note, <em>just for you.</em></h2>
+            </div>
+
+
+
+            <div class="letter-paper">
+
+                <div class="letter-stamp">JUST FOR YOU ♡</div>
+
+                <p class="letter-date">A FEW WORDS FROM MY HEART</p>
+
+                <h3>Dear Nagoor,</h3>
+
+                <p id="letterTyping"></p>
+                <span id="letterCursor" class="typing-cursor">|</span>
+
+                <div class="letter-sign">
+                    <span>With lots of care,</span>
+                    <strong>Your friend ♡</strong>
+                </div>
+
+            </div>
+
+            <button class="next-slide" data-next="#secretMessage">
+                ONE THING I KEPT HIDDEN
+                <span class="arrow">↓</span>
+            </button>
+
+            <span class="hero-number">04 / 07</span>
+
+        </section>
+
+
+        <!-- SECTION 5: SECRET MESSAGE -->
+        <section class="section secret-section" id="secretMessage">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">SOMETHING I NEVER SAID ALOUD</span>
+
+                <h2>A little <em>secret.</em></h2>
+
+                <p class="section-description">
+                    There's one more thing hidden here.
+                    Take your time.
+                </p>
+
+            </div>
+
+
+            <div class="secret-envelope">
+
+                <div class="secret-seal">N</div>
+
+                <span class="secret-label">PRIVATE NOTE • JUST FOR YOU</span>
+
+                <div class="secret-content">
+
+                    <p id="secretTyping"></p>
+
+                    <span class="typing-cursor" id="secretCursor">|</span>
+
+                </div>
+
+                <button class="gold-button" id="revealSecret">
+                    Reveal my secret <span>♡</span>
+                </button>
+
+            </div>
+
+
+            <button class="next-slide" data-next="#final">
+                ONE LAST THING
+                <span class="arrow">↓</span>
+            </button>
+
+            <span class="hero-number">05 / 07</span>
+
+        </section>
+
+
+        <!-- SECTION 6: FINAL SURPRISE -->
+        <section class="section ending" id="final">
+
+            <span class="ending-orbit">✧</span>
+
+            <span class="eyebrow">AND BEFORE YOU GO</span>
+
+            <h2>One thing I <em>wish for you.</em></h2>
+
+            <p class="ending-message">
+                I wish your life filled with genuine happiness,
+                beautiful opportunities, peaceful days and people
+                who value the person you are.
+            </p>
+
+            <div class="ending-divider"></div>
+
+            <h3>Some feelings are special.</h3>
+
+            <p class="ending-small">
+                Not every feeling needs an answer.
+                Not every connection needs a name.
+                Sometimes, simply wishing the best for someone
+                is beautiful enough.
+            </p>
+
+            <div class="final-heart">♡</div>
+
+            <p class="final-line">
+                No pressure. No expectations. Just friendship.
+            </p>
+
+            <p class="signature">
+                MADE WITH LOVE • FOR NAGOOR SHAIK
+            </p>
+
+
+            <button class="back-button" id="backToTop">
+                ↶ Read it again
+            </button>
+
+            <span class="hero-number">06 / 07</span>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
